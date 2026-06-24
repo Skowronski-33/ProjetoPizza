@@ -11,6 +11,11 @@ const routes = [
     path: '/pedidos',
     name: 'Pedidos',
     component: () => import(/* webpackChunkName: "pedidos" */ '../views/PedidosView.vue')
+  },
+  {
+    path: '/dashboard',
+    name: 'Dashboard',
+    component: () => import(/* webpackChunkName: "dashboard" */ '../views/DashboardAnaliticoView.vue')
   }
 ]
 
